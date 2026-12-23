@@ -1,0 +1,8 @@
+{
+  "issuer": "https://nmlxc1989-ctrl.github.io/oauth-metadata",
+  "jwks_uri": "https://nmlxc1989-ctrl.github.io/oauth-metadata/.well-known/jwks.json",
+  "id_token_signing_alg_values_supported": ["RS256"],
+  "subject_types_supported": ["public"],
+  "response_types_supported": ["id_token"],
+  "scopes_supported": ["openid"]
+}
